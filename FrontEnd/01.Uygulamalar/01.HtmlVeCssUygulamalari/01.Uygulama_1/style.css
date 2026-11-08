@@ -1,0 +1,100 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+div {
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    color: orangered;
+}
+
+#KaanAcademy {
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url("../../00.wwwroot/01.Image/01.jpeg");
+    background-size: 100% 300px;
+}
+
+.KaanAcademyYazi {
+    font-size: 20px;
+    background-color: lightgreen;
+    text-shadow: 0px 0px 1px black;
+}
+
+.Kurslarimiz {
+    width: 100%;
+    float: left;
+}
+
+.Kurs {
+    padding-top: 10px;
+    float: left;
+    width: 33%;
+    text-align: center;
+}
+
+.Kurs:nth-child(1) {
+    background-image: url("../../00.wwwroot/01.Image/02.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 300px;
+}
+
+.Kurs:nth-child(1) p {
+    color: turquoise;
+}
+
+.Kurs:nth-child(2) {
+    background-image: url("../../00.wwwroot/01.Image/01.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% 300px;
+}
+
+.Kurs:nth-child(2) p {
+    color: green;
+}
+
+.Kurs:nth-child(3) {
+    background-image: url("../../00.wwwroot/01.Image/02.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 300px;
+}
+
+.Kurs:nth-child(3) p {
+    color: purple;
+}
+
+#Hakkimizda {
+    clear: both;
+    height: 300px;
+    background-color: tomato;
+}
+
+#Hakkimizda img {
+    width: 160px;
+    height: 160px;
+    border: 5px dashed black;
+    margin-top: 30px;
+}
+
+#Hakkimizda p {
+    color: black;
+    white-space: pre-line;
+}
+
+#Hakkimizda p::first-line {
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+@media screen and (max-width:992px) {
+    .Kurs {
+        width: 100%;
+    }
+
+    #Hakkimizda {
+        margin-top: 900px;
+    }
+
+}

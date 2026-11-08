@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    /*menüdeki linklere tıklayınca
+    sayfanın yavaş yavaş akmasını
+    sağlar
+    */
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #3b2a20;
+    color: #f3e6d8;
+    line-height: 1.6;
+}
+
+.top{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: space-between;/*birbirinden ayırır*/
+    align-items: center;
+    flex-wrap: wrap;/*sığmayan kısmı alt satıra indir*/
+    padding: 12px 5%;
+}
+.top div,nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    height: 50px;
+    border-radius: 50%;
+}
+.logo p{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #b5651d;
+}
+.top nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.top nav a{
+    color: #3b2a20;
+    text-decoration: none;
+}
+.top nav li a:hover{
+    color:#b5651d;
+}
+
+.hero{
+    /*
+    linear-gradient(135deg, renk1, renk2) iki 
+    renk arasında çapraz geçiş yapar. 
+    Resim dosyasına gerek kalmaz. 135deg yönü belirler, 
+    değiştirip dene.
+    */
+    background: linear-gradient(135deg,#6f4e37,#c68b59);
+    color: white;
+    text-align: center;
+    padding: 90px 5%;
+
+}
+.hero div img{
+    height: 75px;
+}
+.hero h1{
+    /*
+        clamp(2rem, 6vw, 3.4rem) yazı boyutu en az 2rem,
+         en çok 3.4rem olur, arada ekran genişliğine 
+         göre büyür. Telefonda küçük, masaüstünde 
+         büyük başlık için medya sorgusu yazmana gerek 
+         kalmaz.
+    */
+    font-size: clamp(2rem,6vw,3.4rem);
+}
+.hero p{
+    font-size:1.1rem;
+    margin: 12px 0 24px;
+}
+.btn{
+    display: inline-block;
+    background-color: white;
+    color: #6f4e37;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    /*
+    transition: transform 0.2s hover’daki değişimi 
+    anında değil 0.2 saniyede yumuşakça yapar.
+    */
+    transition: transform 1s;
+}
+.btn:hover{
+    /*
+    transform: translateY(-3px) scale(1.04)
+     butonu 3px yukarı kaldırır ve %4 büyütür.
+    */
+    transform: translateY(-3px) scale(1.04);
+}
+
+section{
+    padding: 60px 5%;
+    max-width: 1100px;
+    margin: auto;
+}
+h2{
+    text-align: center;
+    color: #b5651d;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+.e img{
+    height: 65px;
+}
+.menu{
+    /*
+    minmax(220px, 1fr) bir sütun en az 220px, en çok eşit pay (1fr) olsun.
+repeat(auto-fit, ...) bu sütunlardan satıra kaç tane sığıyorsa o kadar oluştur.
+    */
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.item{
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.item h3{
+    color: black;
+}
+.item .e{
+    font-size: 3rem;
+}
+.item span{
+    display: block;
+    color: #b5651d;
+    font-weight: bold;
+    margin-top: 8px;
+}
+.item:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.about{
+    display: block;
+    /*
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    */
+    align-items: center;
+    text-align: center;
+}
+.pic{
+    height: 290px;
+    border-radius: 14px;
+    background: linear-gradient(45deg,#6f4e37, #c68b59);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+    margin-bottom: 30px;
+}
+.pic img{
+    height: 50px;
+}
+
+form{
+    display: grid;
+    gap: 12px;
+    max-width: 480px;
+    margin: auto;
+}
+input, textarea{
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font: inherit;
+}
+input:focus,textarea:focus{
+    outline: 2px solid #b5651d;
+}
+
+button{
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    background: #b5651d;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+footer{
+    text-align: center;
+    padding: 24px;
+    color: #7a6a5d;
+}
+/*Ekran 700px ve daha dar olduğunda*/
+@media (max-width:700px){
+    .top{
+        justify-content: center;
+    }
+}
+
+

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text (Metin) Düzenleme</title>
+    <link rel="stylesheet" href="../../00.wwwroot/03.FontFamily/Caveat/Caveat-VariableFont_wght.ttf">
+
+    <style>
+        @font-face {
+            font-family: 'Caveat';
+            /* Dosya yolunun doğruluğundan emin olmak için static klasöründeki Regular'ı bağlıyoruz */
+            src: url('../../00.wwwroot/03.FontFamily/Caveat/static/Caveat-Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'CaveatYellowTail';
+            /* Dosya yolunun doğruluğundan emin olmak için static klasöründeki Regular'ı bağlıyoruz */
+            src: url('../../00.wwwroot/03.FontFamily/Caveat_Indie_Flower_Yellowtail/Yellowtail/Yellowtail-Regular.ttf') format('truetype');
+            font-weight: lighter;
+            font-style: normal;
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        #ilkFontFamily {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2em;
+            /* bir üst etikette(parent)de belirtilen yazı tipinin 2 katını alır */
+        }
+
+        #Caveat_family {
+            font-family: "Caveat", cursive;
+            font-size: 2rem;
+            /*kökde(html) de belirtilen yazı tipinin iki katını alır*/
+        }
+
+        #Caveat_yellowTail {
+            font-family: "CaveatYellowTail", cursive;
+            font-size: 30px;
+            /*istediğimiz fontu bağımsız ayarlamamızı sağlar*/
+        }
+
+        /*++++++++++++++++++++++Font-style And Font Weight+++++++++++++++++++++++++++++++++++++++*/
+        #font_styl-italic {
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        #font_style_inherit {
+            font-style: inherit;
+            /*parent(atasının)'ın stilini alır*/
+            font-weight: 900;
+        }
+
+        .color {
+            color: red;
+        }
+
+        .background_color {
+            background-color: blue;
+        }
+
+        /*++++++++++++++++++++++Font-Varient(Font Çeşitliliği)+++++++++++++++++++++++++++++++++++++++*/
+        #font_variant {
+            font-variant: small-caps;
+        }
+
+        /*++++++++++++++++++++++Yazı Rengini Ayarlama(Color)+++++++++++++++++++++++++++++++++++++++*/
+        #Renk1_color {
+            color: red;
+        }
+
+        #Renk2_color_rgb {
+            color: rgb(125 120 45);
+        }
+
+        #Renk3_color_rgba {
+            color: rgba(120, 45, 15, 0.5);
+            /*Saydamlık ayarlar*/
+        }
+
+        #Renk4_hexadecimal {
+            color: #124596;
+        }
+
+        /*++++++++++++++++++++++Text Align (Metin Hizalama)+++++++++++++++++++++++++++++++++++++++*/
+        #center {
+            text-align: center;
+        }
+
+        #Right {
+            text-align: right;
+        }
+
+        #Left {
+            text-align: left;
+        }
+
+        #initial {
+            text-align: initial;
+            /* orjinal olarak durur */
+        }
+
+        #inherit {
+            text-align: inherit;
+            /*Parenta göre hizalar*/
+        }
+
+        .Dikey_Hizalama {
+            border: 2px Solid black;
+            height: 150px;
+        }
+
+        #DikeyHizalama_1 {
+            display: table-cell;
+            /*Tablo Oluşturur*/
+            vertical-align: middle;
+            /*Tablolarda çalışır*/
+        }
+
+        #DikeyHizalama_2 {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        /*++++++++++++++++++++++Text Decoration (Metin Süsleme)+++++++++++++++++++++++++++++++++++++++*/
+
+        #line_through {
+            text-decoration: line-through;
+        }
+
+        #overline {
+            text-decoration: overline;
+        }
+
+        #underline {
+            text-decoration: underline;
+        }
+
+        #Ozel span {
+            text-decoration: underline;
+        }
+
+        #Link {
+            text-decoration: none;
+        }
+
+        #text_indent {
+            text-indent: 15px;
+            /*belirtilen piksel kadar sağ alır*/
+        }
+
+        /*++++++++++++++++++++++Text Shadow (Metin Gölgelendirme)+++++++++++++++++++++++++++++++++++++++*/
+        #text_shadow_1 {
+            text-shadow: 10px -5px 3px black;
+            /*sağa-sol, aşağı-yukarı, gölge miktarı*/
+        }
+
+        #text_shadow_2 {
+            text-shadow: rgba(0, 0, 0, 0.5) 5px -5px 1px;
+        }
+
+        /*++++++++++++++++++++++Text Transform (Metin Dönüşüşü)+++++++++++++++++++++++++++++++++++++++*/
+
+        #capitalize {
+            text-transform: capitalize;
+        }
+
+        #uppercase {
+            text-transform: uppercase;
+        }
+
+        #lowercase {
+            text-transform: lowercase;
+        }
+
+        /*++++++++++++++++++++++Letter Spacing (Harf Boşluğu)+++++++++++++++++++++++++++++++++++++++*/
+        #letter_spacing {
+            letter-spacing: 2px;
+        }
+
+        /*++++++++++++++++++++++Word Spacing (Kelime Boşluğu)+++++++++++++++++++++++++++++++++++++++*/
+    
+        #word_spacing{
+            word-spacing: 5px;
+        }
+        #white_spacing{
+            /* nowrap -> gereksiz boşlukları siler 
+                pre -> html etiketi içerisinde ayarlandığı gibi bırakır
+                pre-line -> gereksizboşluğu alır ama alt satıra geçen metinlere dokunmaz
+                pre_wrap -> ayarlandığı gibi bırakır
+            */
+            white-space:pre;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Font Family</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+
+    <p id="ilkFontFamily">Lorem ipsum dolor sit amet.</p>
+
+    <p id="Caveat_family">Lorem ipsum dolor sit amet.</p>
+
+    <p id="Caveat_yellowTail">Lorem ipsum dolor sit amet.</p>
+    <hr>
+
+    <!--+++++++++++++++++++++++Font-style And Font Weight+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Font Style And Font Weight</h1>
+
+    <p id="font_styl-italic">Lorem ipsum dolor sit amet.</p>
+
+    <div id="ilkFontFamily">
+        <p id="font_style_inherit">Lorem ipsum dolor sit amet.</p>
+    </div>
+    <hr>
+    <!--+++++++++++++++++++++++Font-Varient(Font Çeşitliliği)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Font-Variant</h1>
+    <p id="font_variant">Lorem, ipsum dolor.</p>
+    <p>Lorem, ipsum dolor.</p>
+    <hr>
+    <!--+++++++++++++++++++++++Yazı Rengi Ayarlama+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Yazı Rengi Ayarlama</h1>
+    <p id="Renk1_color">Lorem, ipsum dolor.</p>
+    <p id="Renk2_color_rgb">Lorem, ipsum dolor.</p>
+    <p id="Renk3_color_rgba">Lorem, ipsum dolor.</p>
+    <p id="Renk4_hexadecimal">Lorem, ipsum dolor.</p>
+    <hr>
+    <!--+++++++++++++++++++++++Text ALign(Metin Hizalama)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Text Align (Metin Hizalama)</h1>
+
+    <p id="center">Lorem ipsum dolor sit amet.</p>
+    <p id="Right">Lorem ipsum dolor sit amet.</p>
+    <p id="Left">Lorem ipsum dolor sit amet.</p>
+    <p id="initial">Lorem ipsum dolor sit amet.</p>
+
+    <div style="text-align: right;">
+        <p id="inherit">Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <p id="DikeyHizalama_1" class="Dikey_Hizalama">Lorem ipsum dolor sit amet.</p>
+    <br>
+    <p id="DikeyHizalama_2" class="Dikey_Hizalama">Lorem ipsum dolor sit amText Shadow (Metin Gölgelendirmeet.</p>
+    <hr>
+    <!--+++++++++++++++++++++++Text Decoration (Metin Süsleme)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Text Decoration (Metin Süsleme)</h1>
+    <p id="line_through">Lorem ipsum dolor sit amet.</p>
+    <p id="overline">Lorem ipsum dolor sit amet.</p>
+    <p id="underline">Lorem ipsum dolor sit amet.</p>
+    <p id="Ozel"><span>İsmail ÇAĞAN</span> Yazılım Mühendisi</p>
+    <a id="Link" href="https:/www.google.com">GOOGLE GİT</a>
+    <p id="text_indent">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Delectus tempore tempora necessitatibus error molestias vero
+        animi consequatur quidem, iure ut sint repellat, quis dolorem
+        exercitationem eveniet voluptatibus modi et accusantium.
+    </p>
+    <hr>
+    <!--+++++++++++++++++++++++Text Shadow (Metin Gölgelendirme)+++++++++++++++++++++++++++++++++++++++-->
+
+    <h1>Text Shadow (Metin Gölgelendirme)</h1>
+    <p id="text_shadow_1">Lorem ipsum dolor sit amet.</p>
+    <p id="text_shadow_2">Lorem ipsum dolor sit amet.</p>
+    <hr>
+
+    <!--++++++++++++++++++++++Text Transform (Metin Dönüşüşü)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Text Transform (Metin Dönüşümü)</h1>
+    <p id="capitalize">Lorem ipsum dolor sit amet.</p>
+    <p id="lowercase">Lorem ipsum dolor sit amet.</p>
+    <p id="uppercase">Lorem ipsum dolor sit amet.</p>
+    <hr>
+    <!--++++++++++++++++++++++Letter Spacing (Harf Boşluğu)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Letter Spacing (Harf Boşluğu)</h1>
+    <p id="letter_spacing">Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <hr>
+    <!--++++++++++++++++++++++Word Spacing (Kelime Boşluğu)+++++++++++++++++++++++++++++++++++++++-->
+    <h1>Word Spacing (Kelime Boşluğu)</h1>
+    <p id="word_spacing">Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+
+    <p id="white_spacing">Lorem ipsum dolor              sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+</body>
+
+</html>

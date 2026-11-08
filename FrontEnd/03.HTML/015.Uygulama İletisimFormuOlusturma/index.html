@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uygulama İletisim Formu Olusturma</title>
+    <style>
+        form {
+            padding: 10px 0;
+            margin: 10px 50px 10px 50px;
+            background-color: gray;
+            text-align: center;
+        }
+
+        form div {
+            margin: 10px 10px 10px 10px;
+        }
+
+        #ad_id {
+            margin-left: 25px;
+        }
+
+        .input {
+            width: 270px;
+            height: 20px;
+        }
+
+        select {
+            display: inline-block;
+        }
+
+        #cinsiyet {
+            margin-right: 160px;
+        }
+        #guvenlik{
+            margin-right: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <div>
+            <label for="">İsim:</label>
+            <input class="input" type="text" name="" id="ad_id" placeholder="isim:">
+        </div>
+        <div>
+            <label for="">Soyisim:</label>
+            <input class="input" type="text" name="" id="" placeholder="Soyad:">
+        </div>
+        <div>
+            <label for="">Seviğin Spor :</label>
+            <input type="checkbox" name="" id=""> Futbol
+            <input type="checkbox" name="" id=""> Basketbol
+            <input type="checkbox" name="" id=""> Voleybol
+        </div>
+        <div id="cinsiyet">
+            <label for="">Cinsiyet</label>
+            <input type="radio"> Erkek
+            <input type="radio"> Kadın
+        </div>
+        <div id="guvenlik">
+            <label for="">Güvenlik Sorusu: Türkiye'nin Başkenti neresidir?</label>
+            <br>
+            <br>
+            <select name="" id="">
+                <option value="">Lütfen bir cevap seçiniz...</option>
+                <option value="">Ankara</option>
+                <option value="">İstanbul</option>
+                <option value="">Ordu</option>
+            </select>
+        </div>
+        <div>
+            <input type="submit" value="Kayıt Ol">
+        </div>
+    </form>
+</body>
+
+</html>

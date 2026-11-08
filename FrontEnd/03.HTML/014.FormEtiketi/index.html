@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Etiketi</title>
+    <style>
+        #cinsiyet input {
+            display: inline;
+            float: left;
+        }
+
+        #form_div {
+            text-align: center;
+            width: 50%;
+            background-color: lightblue;
+        }
+
+        #form_div form input {
+            height: 25px;
+            width: 97.5%;
+            display: inline-block;
+            margin: 5px 0 5px 0;
+        }
+    </style>
+</head>
+
+<body id="body">
+    <div id="form_div">
+        <form action="">
+            <input type="text" name="" id="" placeholder="isim...">
+            <input type="text" name="" id="" value="soyisim...">
+            <input type="password" name="" id="" placeholder="şifre...">
+            <div id="cinsiyet">
+                <label for="">Cinsiyet</label>
+                <input type="radio" name="cinsiyet" id="erkekid" value="Erkek">Erkek
+                <input type="radio" name="cinsiyet" id="kadınid" value="Kadın">Kadın
+            </div>
+            
+            <div style="display:inline-block; float: left;">
+                <label for="">Memleket</label>
+                <select name="" id="">
+                    <option value="">Ordu</option>
+                    <option value="">İstanbul</option>
+                </select>
+            </div>
+            <input type="submit" value="Gönder">
+        </form>
+    </div>
+</body>
+
+</html>

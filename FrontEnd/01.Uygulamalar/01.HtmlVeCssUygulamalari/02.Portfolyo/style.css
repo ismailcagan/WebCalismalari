@@ -1,0 +1,155 @@
+@font-face {
+    font-family: 'CaveatYellowTail';
+    /* Dosya yolunun doğruluğundan emin olmak için static klasöründeki Regular'ı bağlıyoruz */
+    src: url('../../00.wwwroot/03.FontFamily/Caveat_Indie_Flower_Yellowtail/Yellowtail/Yellowtail-Regular.ttf') format('truetype');
+    font-weight: lighter;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "CaveatYellowTail", cursive;
+    font-size: 2rem;
+    background-color: #f7f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+header{
+    background: #4f46e5;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+.avatar img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: white;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+nav{
+    background-color: white;
+    text-align: center;
+    padding: 12px;
+}
+nav li a{
+    color: #222;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+nav li a:hover{
+    color: #4f46e5;
+}
+
+section{
+    /*içeriği ortalar ve büyük 
+    ekranda genişlemesini 
+    engeller*/
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+h2{
+    margin-bottom: 16px;
+    color: #4f46e5;
+}
+/*
+1. display: flex
+
+.cards kutusunun çocukları (kartlar) artık alt alta değil yan yana dizilir.
+
+2. flex-wrap: wrap
+
+Flex’in varsayılanı nowrap’tır: kartlar sığmasa bile hepsini tek satıra sıkıştırır, ezilirler. wrap dersen “sığmayan kart bir alt satıra geçsin” demiş olursun. Kartların satır satır dizilmesinin sebebi budur.
+
+3. flex: 1 1 240px
+
+Bu aslında üç değerin kısayoludur:
+
+Değer	Anlamı
+1 (grow)	Satırda boş yer kalırsa, büyüyüp onu paylaş
+1 (shrink)	Yer yetmezse küçülebilirsin
+240px (basis)	Başlangıç genişliğin 240px olsun
+
+Tarayıcı şöyle düşünür: “Bir kart en az 240px ister. Bu satıra kaç tane sığar?”
+
+Örnek: konteyner 900px genişliğinde, 3 kart var
+3 kart × 240px = 720px, artı 2 boşluk × 16px = 32px → toplam 752px. 900px’e sığar.
+Arta kalan ~148px’i kartlar grow: 1 olduğu için eşit paylaşır, böylece her kart yaklaşık 289px olur. Üçü yan yana ve tam genişlikte dizilir.
+Ekran küçülünce (konteyner ~600px)
+3 kart sığmaz (752px gerekir). 2 kart sığar (240+240+16 = 496px).
+Üçüncü kart alt satıra geçer. Üstte 2 kart yarı yarıya genişler, altta tek kart tam genişlikte kalır.
+Telefonda (konteyner ~350px)
+Bir satıra sadece 1 kart sığar, hepsi alt alta dizilir ve tam genişlik alır.
+900px’de 4 kart × 240px + 3 × 16px = 1008px gerekir, sığmaz. Yani 3 kart üstte, 1 kart altta kalır ve alttaki kart grow yüzünden tüm satırı kaplar. Bu istediğin görünüm değilse, kartların aynı genişlikte kalmasını sağlayan Grid’e geçersin. Kafe sitesinde bunu göreceğiz:
+Kendin dene
+flex: 1 1 240px değerini flex: 1 1 400px yap, kartlar daha geç yan yana gelir.
+flex-wrap: wrap satırını sil ve kartların ezildiğini gör.
+.card’a flex: 0 0 240px yaz (grow ve shrink kapalı), kartlar hiç büyümez, sabit 240px kalır.
+
+Bu üç deneme flex mantığını oturtur. Denerken bir şey beklediğin gibi çıkmazsa ne gördüğünü yaz, birlikte bakarız.
+*/
+.cards{
+    /*kartın içerisindeki içerikleri alır ve yan yana dizer*/
+    display: flex;
+    /*sığmayan kartı alt satıra atar*/
+    flex-wrap: wrap;
+    /*aralarına boşluk koyar*/
+    gap: 16px;
+}
+.card{
+    /*flex: 1 1 240px şu demek: 
+    “En az ~240px olmaya çalış, yer varsa 
+    büyü, gerekirse küçül.” 
+    Bu yüzden geniş ekranda 3 kart yan yana, 
+    telefonda alt alta dizilir. 
+    Medya sorgusu yazmadan responsive olmuş 
+    oldu.*/
+    flex: 1 1 240px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    transition: 0.2s;
+}
+
+.card .icon img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 2.2rem;
+}
+.card p{
+    color: #666;
+}
+
+.btn{
+    display: inline-block;
+    background: #4f46e5;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.btn:hover{
+    opacity: 0.85;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}

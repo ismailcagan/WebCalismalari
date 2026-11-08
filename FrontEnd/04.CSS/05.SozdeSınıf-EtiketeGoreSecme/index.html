@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sozde Sınıf-Etikete Gore Secme</title>
+    <style>
+        p {
+            background-color: cornflowerblue;
+        }
+
+        /* ilk satırı ifade eder */
+        #ilk_p::first-line {
+            color: red;
+            background-color: yellow;
+            font-size: 35px;
+        }
+
+        #ikinci_p::after {
+            content: "naber";
+            background-color: green;
+        }
+
+        /*++++++++++++++++++++++++++++++++++++*/
+        /*Normal hali*/
+        a:link {
+            display: block;
+            color: red;
+            font-size: 30px;
+            text-decoration: none;
+        }
+
+        /*Üzerine Tıklanıldığında*/
+        a:hover {
+            color: darkblue;
+        }
+
+        /*Üzerine Tıklanınca*/
+        a:active {
+            color: yellow;
+        }
+
+        /*Tıklanıldıktan sonra*/
+        a:visited {
+            color: lightblue;
+        }
+
+        /*+++++++++++++++++++++++++++++++++++++++++++++++++++*/
+        img {
+            width: 50%;
+        }
+
+        img[title="birkadin"] {
+            border: 5px solid black;
+        }
+        /*title başında Bu geçen ifadeler
+        ^ -> başında
+        $ -> sonunda
+        ~ -> içerisinde
+        */
+        p[title ^="Bu"]{
+            color: red;
+        }
+
+        a[href="https:/www.google.com"]{
+            color: darkblue;
+        }
+        a[target="_blank"]{
+            color:darkred;
+        }
+
+    </style>
+</head>
+
+<body>
+    <p id="ilk_p">İsmail <br> ÇAĞAN</p>
+
+    <p id="ikinci_p">Merhabe </p>
+    <hr>
+    <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+    <a href="https://www.google.com" target="_blank">google git</a>
+    <hr>
+
+    <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+    <img title="birkadin" src="../../00.wwwroot/01.Image/02.jpg" alt="">
+
+    <img src="../../00.wwwroot/01.Image/01.jpeg" alt="">
+
+    <img src="../../00.wwwroot/01.Image/02.jpg" alt="">
+
+    <p title="Bu_paragraf_1">Paragraf-1</p>
+    <p>Paragraf-2</p>
+
+    <a href="https:/www.google.com">GOOGLE</a>
+
+    <a href="https:/www.youtube.com" target="_blank">YOUTUBE</a>
+    
+</body>
+
+</html>
