@@ -1,0 +1,17 @@
+npm install -g create-react-app -> react uygulamalarını geliştirmek için yazıldı
+
+npx create-react-app proje_ismi -> react projesi oluşturma
+
+npm install reactstrap -> reactstrap kurulumu
+
+npm install bootstrap -> bootstrap kurulumu
+
+npm install -g json-server -> json-server kurulumu
+
+sudo npm install -g json-server -> json server kurulumu api için
+json-server --watch db.json -> api çalıştırmak için
+
+npm install alertifyjs -> alertyfy kütüphanesinin kurulumu
+
+install react-router-dom -> router işlemleri için kuruldu
+

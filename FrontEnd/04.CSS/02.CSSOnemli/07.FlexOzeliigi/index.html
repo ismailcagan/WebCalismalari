@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Ozelliği</title>
+    <style>
+        .container {
+            background-color: aqua;
+            height: 250px;
+
+            display: flex;
+            /* flex-direction: row-reverse; */
+            /*Dizilimi ters çevirir*/
+            /*flex-direction: column;*/
+            /*colon olarak yukarıdan aşağı dizer(yukarıdan aşağı)*/
+            /*flex-direction: column-reverse; */
+            /* colonu ters çevirir(aşağıdan yukarı) */
+
+            flex-wrap: wrap; /*yan yana gelen kutular sıkışmaz. sıkışan kutular alta gelir*/
+
+            justify-content: center; /*Kutunun içeriğini ortalar*/
+
+            justify-content: space-between; /* Aralarındaki boşluk eşit olacak şekilde sağa ve sola yaslar  */
+
+            justify-content: space-around; /* sağada-solda-aralarında boşluk olacak şekilde hizalar */
+
+            align-items: center; /*Dikeyde hizalar başlangıç ve bitişi uça yaslar*/
+
+            align-content: center; /* Dİkeyde hizalar başlangıç ve bitişideortaya alır */
+
+            gap: 10px; /*Kutular arası boşluk belirler*/
+
+        }
+
+        .box {
+            width: 50px;
+            height: 50px;
+            background-color: darkblue;
+            margin-bottom: 5px;
+            margin: 5px;
+            border: 3px solid black;
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+        }
+        .mybox{
+            order: -1; /*Kutuların yerlerideğişir (farklı değerler alır)*/
+            flex-grow: 1; /* orantılı olarak genişliğini ayarlar */
+
+        }
+        .mybox2{
+            flex-shrink: 1; /* gerektiğinde Küçülmeyi tetikler*/
+        }
+        .mybox3{
+            align-self: flex-start;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box mybox2">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+       
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box mybox">8</div>
+
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box mybox3">8</div>
+      
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Özelliği</title>
+    <style>
+        div{
+            text-align: center;
+            background-color: aqua;
+        }
+        h1{
+            color: yellow;
+            background-color: red;
+        }
+        .background_image{
+            width: 500px;
+            height: 500px;
+            background-image: url("../../../02.wwwroot/01.Image/01.jpeg");
+            background-repeat: no-repeat; /*aynı resmi tekrarlamaz*/
+            /*background-attachment: local;*/ /*resmin sabit kalmasını sağlar*/
+            background-position:center; /*resmi konumunda ortalar*/
+            background-size: contain;
+
+            /* Eğer div'in kendisini de sayfada ortalamak isterseniz alt satırı ekleyebilirsiniz: */
+            margin: 0 auto; 
+        }
+        /*
+        • background-attachment: local; kaldırıldı: 
+        Bu özellik arka planın konumlandırılmasını bozuyordu. 
+        Sayfa kaydırılırken resmin sabit kalmasını istiyorsanız 
+        fixed kullanabilirsiniz, ancak standart kutu içi ortalamada 
+        bu özelliğe ihtiyaç yoktur.
+        • background-size: contain; eklendi: Eğer resminiz 500x500px 
+        boyutundan büyük veya küçükse, center yapsanız bile 
+        kırpılabilir veya kutuyu doldurmayabilir. contain resmi en 
+        boy oranını koruyarak kutunun içine sığdırır. Kutuyu tamamen 
+        kaplamasını isterseniz cover değerini de deneyebilirsiniz.
+        • margin: 0 auto; eklendi: text-align: center; özelliği 
+        sadece metinleri ve inline (satır içi) elemanları ortalar. 
+        div gibi blok elemanları sayfada ortalamak için 
+        margin: 0 auto; kullanılması gerekir.
+        */
+    </style>
+
+</head>
+<body>
+    
+    <h1>Background Color</h1>
+
+    <div class="background_image">
+
+    </div>
+</body>
+</html>

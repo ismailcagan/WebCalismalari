@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animasyonlar</title>
+    <style>
+        .background-red{
+            background-color: red;
+        }
+        .background-green{
+            background-color: green;
+        }
+        .background-blueviolet{
+            background-color: blueviolet;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            animation-name: renkdegis;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+        .box1{
+            margin-top: 20px;
+            width: 200px;
+            height: 200px;
+            animation-name: degis;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+        @keyframes renkdegis{
+            from{
+                background-color: black;
+                width: 200px;
+                height: 200px;
+            }
+            to{
+                background-color: brown;
+                width: 250px;
+                height: 250px;
+            }
+        }
+        @keyframes degis{
+            0%{
+                background-color: red;
+            }
+            25%{
+                background-color: white;
+            }
+            50%{
+                background-color: red;
+            }
+            100%{   
+                background-color: yellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box background-blueviolet">
+    </div>
+
+    <div class="box1 background-green">
+
+    </div>
+</body>
+</html>

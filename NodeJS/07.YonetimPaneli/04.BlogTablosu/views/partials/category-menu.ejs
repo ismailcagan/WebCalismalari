@@ -1,0 +1,22 @@
+<table>
+    <td><a href="/blogs" class="<%= selectedCategory === null ? 'active' : '' %>">Tüm Kurslar</a></td>
+    <!-- <% for (let i=0; i < categories.length; i++) { %>
+                        <tr>
+                            <td><a href="">
+                                    <%= categories[i] %>
+                                </a></td>
+                        </tr>
+                        <% } %> -->
+
+    <% categories.forEach(function(category){ %>
+        <% let aActive="" ; if (typeof selectedCategory !=='undefined' && selectedCategory==category.categoryid) {
+            aActive="active" ; } %>
+
+            <tr>
+                <td><a href="/blogs/category/<%= category.categoryid %>" class="<%= aActive %>">
+                        <%= category.name %>
+                    </a>
+                </td>
+            </tr>
+            <% }) %>
+</table>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>
+        <%= title %> - BlogApp
+    </title>
+</head>
+
+<body>
+    <%- include('../partials/nav') %>
+
+        <div class="container main_layout">
+            <section class="Category">
+                <div class="Category-item">
+                    <%- include('../partials/category-menu',categories) %>
+                </div>
+            </section>
+
+            <section class="cards">
+                <h1>
+                    <%= title %>
+                </h1>
+                <div class="card">
+                    <% blogs.forEach(function(item){ %>
+                        <%- include('../partials/blog-card',item) %>
+                            <% }) %>
+                </div>
+            </section>
+        </div>
+        <% if (blogs.filter(x=>x.anasayfa && x.onay)>3) { %>
+            <%- include('../partials/paginations') %>
+                <% } %>
+
+</body>
+
+</html>

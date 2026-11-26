@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Users Blog-Details Sayfası</title>
+    <style>
+        .card{
+            max-width: 900px;
+            margin: 20px auto;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+            overflow: scroll;
+        }
+    </style>
+</head>
+
+<body>
+    <%- include("../partials/nav") %>
+        <h2>
+            <%= blog.title %>
+        </h2>
+        <div class="card">
+            <div class="card-item">
+                <img src="/static/image/<%= blog.resim %>" alt="">
+                <div class="card-body">
+                    <h2>
+                        <%= blog.baslik %>
+                    </h2>
+                    <p>
+                        <%= blog.aciklama %>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+</body>
+
+</html>

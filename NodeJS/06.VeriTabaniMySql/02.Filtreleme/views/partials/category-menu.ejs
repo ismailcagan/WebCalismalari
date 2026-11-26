@@ -1,0 +1,33 @@
+<table>
+    <!-- <% for (let i=0; i < categories.length; i++) { %>
+                        <tr>
+                            <td><a href="">
+                                    <%= categories[i] %>
+                                </a></td>
+                        </tr>
+                        <% } %> -->
+
+    <% categories.forEach(function(category){ %>
+        <tr>
+            <td><a href="">
+                    <%= category %>
+                </a>
+            </td>
+        </tr>
+        <% }) %>
+
+            <!--
+                    <tr>
+                        <td><a href="">Web Gelistirme</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Mobil Uygulama</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Veri Analizi</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Programlama</a></td>
+                    </tr>
+                    -->
+</table>

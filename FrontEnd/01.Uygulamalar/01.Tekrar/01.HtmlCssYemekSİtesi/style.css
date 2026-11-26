@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
+header{
+    background-color: #e3651d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+header h1{
+    margin-bottom: 10px;
+}
+nav ul{
+    list-style: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+}
+.search-container{
+    max-width: 800px;
+    margin: 30px auto;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-container input{
+    padding: 20px;
+    width: 70%;
+    border-radius: 30px 0 0 30px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.search-container button{
+    padding: 20px 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #ff5733;
+    border: none;
+    outline: none;
+    border-radius: 0 30px 30px 0;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+}
+.search-container button:hover{
+    background-color: #ff3d00;
+    transition: 300ms all;
+}
+.hero{
+    background-image: url("../../../02.wwwroot/01.Image/01.jpeg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: repeat;
+    /*background-attachment: local;*/
+    color: #fff;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 0;
+}
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.button{
+    display: inline-block;
+    background-color: #ff5733;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 4px;
+    transition: 300ms all;
+}
+
+
+
+
+
+
+
+
+
+
+
+

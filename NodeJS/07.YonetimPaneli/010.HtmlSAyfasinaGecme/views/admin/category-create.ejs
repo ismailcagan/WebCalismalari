@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Category Create</title>
+    <style>
+        .card {
+            max-width: 900px;
+            margin: 20px auto;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+            overflow: scroll;
+        }
+
+        .card-item.form-box {
+            display: block;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <%- include("../partials/nav") %>
+        <div class="card">
+            <div class="card-item form-box">
+                <!-- <form method="POST" enctype="multipart/form-data"> -->
+                <form method="POST">
+                    <div class="form-group">
+                        <label for="name">Kategory Adı</label>
+                        <input type="text" id="name" name="name" class="form-control"
+                            placeholder="Kategory Adını giriniz..." required>
+                    </div>
+                    <button type="submit" class="btn-submit">Kaydet</button>
+                </form>
+            </div>
+        </div>
+</body>
+
+</html>

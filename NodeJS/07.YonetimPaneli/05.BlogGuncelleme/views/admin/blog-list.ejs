@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>
+        <%= typeof title !=='undefined' ? title : 'Blog Listesi' %>
+    </title>
+    <style>
+        .card {
+            max-width: 1100px;
+            margin: 25px auto;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            background-color: white;
+        }
+
+        /* Mevcut style.css'teki yatay flex'i dikey blok düzenine çeviriyoruz */
+        .card-item.table-box {
+            display: block;
+            padding: 25px;
+            width: 100%;
+            overflow-x: auto;
+            /* Küçük ekranlarda tablonun taşmasını önler */
+        }
+    </style>
+</head>
+
+<body>
+    <%- include("../partials/nav") %>
+
+        <div class="card">
+            <div class="card-item table-box">
+                <div class="table-header">
+                    <h2>Blog Listesi</h2>
+                    <a href="/admin/blog/create" class="btn-add">+ Yeni Blog Ekle</a>
+                </div>
+
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 60px;">ID</th>
+                            <th style="width: 110px;">Resim</th>
+                            <th>Başlık</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% if (typeof blogs !=='undefined' && blogs.length> 0) { %>
+                            <% blogs.forEach(blog=> { %>
+                                <tr>
+                                    <td>#<%= blog.blogid %>
+                                    </td>
+                                    <td>
+                                        <img src="/static/image/<%= blog.resim %>" alt="<%= blog.baslik %>"
+                                            class="table-img">
+                                    </td>
+                                    <td><strong>
+                                            <%= blog.baslik %>
+                                        </strong></td>
+
+                                    <td class="action-buttons">
+                                        <a href="/admin/blogs/<%= blog.blogid %>" class="btn-edit">Edit</a>
+                                        <a href="/admin/blog/delete/<%= blog.blogid %>" class="btn-delete">Sil</a>
+                                    </td>
+                                </tr>
+                                <% }) %>
+                                    <% } else { %>
+                                        <tr>
+                                            <td colspan="6" style="text-align: center; padding: 20px;">Henüz eklenmiş
+                                                bir blog bulunmuyor.</td>
+                                        </tr>
+                                        <% } %>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+</body>
+
+</html>

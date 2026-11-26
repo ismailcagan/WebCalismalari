@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>
+        <%= title %> - BlogApp
+    </title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="/static/image/images.jpeg" alt="">
+            <h2>Blogapp</h2>
+        </div>
+        <div class="menus">
+            <ul>
+                <li><a href="/blogs">Blog Listesi</a></li>
+                <li><a href=""></a></li>
+                <li><a href=""></a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container main_layout">
+        <section class="Category">
+            <div class="Category-item">
+                <table>
+                    <!-- <% for (let i=0; i < categories.length; i++) { %>
+                        <tr>
+                            <td><a href="">
+                                    <%= categories[i] %>
+                                </a></td>
+                        </tr>
+                        <% } %> -->
+
+                    <% categories.forEach(function(category){ %>
+                        <tr>
+                            <td><a href="">
+                                    <%= category %>
+                                </a>
+                            </td>
+                        </tr>
+                        <% }) %>
+
+                            <!--
+                    <tr>
+                        <td><a href="">Web Gelistirme</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Mobil Uygulama</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Veri Analizi</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="">Programlama</a></td>
+                    </tr>
+                    -->
+                </table>
+            </div>
+        </section>
+
+        <section class="cards">
+            <h1>
+                <%= title %>
+            </h1>
+            <div class="card">
+                <% blogs.forEach(function(item){ %>
+                    <% if (item.anasayfa && item.onay) { %>
+                        <div class="card-item">
+                            <img src="/static/image/<%= item.resim %>" alt="">
+                            <div class="card-body">
+                                <h2>
+                                    <%= item.baslik %>
+                                </h2>
+                                <p>
+                                    <%= item.aciklama %>
+                                </p>
+                            </div>
+                        </div>
+                        <% } %>
+                            <% }) %>
+
+
+                                <!-- <div class="card-item">
+                    <img src="/static/image/images.jpeg" alt="">
+                    <div class="card-body">
+                        <h2>Komple Uygulamalı Web Gelistirme</h2>
+                        <p>Sıfırdan ileri seviyeye "Web Geliştirme":Html,Css, Sass,Flexbox
+                            bootstrap, Javascript, Angular, JQuery, Aspnetcore, mvc
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <img src="/static/image/images.jpeg" alt="">
+                    <div class="card-body">
+                        <h2>Komple Uygulamalı Web Gelistirme</h2>
+                        <p>Sıfırdan ileri seviyeye "Web Geliştirme":Html,Css, Sass,Flexbox
+                            bootstrap, Javascript, Angular, JQuery, Aspnetcore, mvc
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <img src="/static/image/images.jpeg" alt="">
+                    <div class="card-body">
+                        <h2>Komple Uygulamalı Web Gelistirme</h2>
+                        <p>Sıfırdan ileri seviyeye "Web Geliştirme":Html,Css, Sass,Flexbox
+                            bootstrap, Javascript, Angular, JQuery, Aspnetcore, mvc
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card-item">
+                    <img src="/static/image/images.jpeg" alt="">
+                    <div class="card-body">
+                        <h2>Komple Uygulamalı Web Gelistirme</h2>
+                        <p>Sıfırdan ileri seviyeye "Web Geliştirme":Html,Css, Sass,Flexbox
+                            bootstrap, Javascript, Angular, JQuery, Aspnetcore, mvc
+                        </p>
+                    </div>
+                </div> -->
+
+            </div>
+        </section>
+    </div>
+    <section class="pages container">
+        <ul>
+            <li>
+                <a href="">Geri</a>
+            </li>
+            <li>
+                <a class="active" href="">1</a>
+            </li>
+            <li>
+                <a href="">2</a>
+            </li>
+            <li>
+                <a href="">3</a>
+            </li>
+            <li>
+                <a href="">Next</a>
+            </li>
+        </ul>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Yapı</title>
+    <style>
+        /*min 1200 piksel ve üstü ise*/
+        @media only screen and (min-width: 1200px) {
+            body {
+                background-color: aqua;
+            }
+        }
+
+        /*1199 ve 992 ekran arası*/
+        @media only screen and (max-width: 1199px) and (min-width: 992px) {
+            body {
+                background-color: gold;
+            }
+        }
+
+        @media only screen and (max-width: 991px) and (min-width: 768px) {
+            body {
+                background-color: green;
+            }
+        }
+
+        @media only screen and (max-width: 767px) and (min-width: 576px) {
+            body {
+                background-color: black;
+            }
+        }
+        /*max 575 ve aşağısıekran için*/
+        @media only screen and (max-width: 575px) {
+            body {
+                background-color: blueviolet;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+</body>
+
+</html>

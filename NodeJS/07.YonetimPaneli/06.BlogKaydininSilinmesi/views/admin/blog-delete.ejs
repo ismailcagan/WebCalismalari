@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>
+        <%= typeof title !=='undefined' ? title : 'Blog Listesi' %>
+    </title>
+    <style>
+        .card {
+            max-width: 1100px;
+            margin: 25px auto;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            background-color: white;
+        }
+
+        /* Mevcut style.css'teki yatay flex'i dikey blok düzenine çeviriyoruz */
+        .card-item.table-box {
+            display: block;
+            padding: 25px;
+            width: 100%;
+            overflow-x: auto;
+            background-color: lightslategray;
+            color: white;
+            text-align: center;
+            /* Küçük ekranlarda tablonun taşmasını önler */
+        }
+    </style>
+</head>
+
+<body>
+    <%- include("../partials/nav") %>
+
+        <div class="card">
+            <div class="card-item table-box">
+                <div>
+                    <b>
+                        <%= blog.baslik %>
+                    </b><br>
+                    <p>isimli blog kaydını silmek istiyormusunuz</p>
+                    <form method="post">
+                        <input type="hidden" name="blogid" value="<%= blog.blogid %>">
+                        <div style="margin-top: 20px;">
+                            <button style="color: white; padding: 10px 20px; background-color: red; border: none; font-size: 20px;"
+                                type="submit">Evet</button>
+                            <a href="/admin/blogs" style="color: white; padding: 10px 20px; background-color: darkblue; border: none; font-size: 20px; text-decoration: none;">Vazgeç</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>

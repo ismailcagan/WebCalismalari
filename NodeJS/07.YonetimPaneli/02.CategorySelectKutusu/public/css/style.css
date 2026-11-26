@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    color: black;
+    font-size: 16px;
+}
+
+nav {
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+
+.menus ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menus a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.main_layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.Category {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.Category-item table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.Category-item td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.Category-item td:hover {
+    background-color: #e9ecef;
+}
+
+.Category-item a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    font-weight: bold;
+}
+
+.cards {
+    flex: 1;
+}
+
+.cards h1 {
+    margin-bottom: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-item {
+    display: flex;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card-item img {
+    width: 180px;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    font-size: 1.3rem;
+}
+
+.pages ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+.pages a{
+    text-decoration: none;
+    padding: 8px 14px;
+    background-color: white;
+    color: blue;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.pages a.active, .pages a:hover{
+    background-color: blue;
+    color: white;
+}
+.Category-item a.active {
+    background-color: #0d6efd; /* Arka plan rengi (mavi) */
+    color: #ffffff !important; /* Yazı rengi (beyaz) */
+    font-weight: bold;
+    display: block;            /* Tüm hücreyi kaplaması için */
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+.form-title {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid aliceblue;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #fafafa;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: blue;
+    background-color: white;
+}
+
+.form-check-group {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 22px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background-color: #0000cc;
+}

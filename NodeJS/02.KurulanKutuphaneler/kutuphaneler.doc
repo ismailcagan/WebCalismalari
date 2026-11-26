@@ -1,0 +1,14 @@
+
+
+npm i nodemon@2.0.19 --save-dev
+
+npm i ejs@3.1.8
+
+npm i mysql2
+
+npm i multer@1.4.5-lts.1
+
+npm install @ckeditor/ckeditor5-build-classic
+
+npm i sequelize
+

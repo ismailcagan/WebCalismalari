@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visibility Property</title>
+    <style>
+        #div1 {
+            display: inline-block;
+            border: 2px solid red;
+            background-color: red;
+        }
+
+        #div2 {
+            display: inline-block;
+            border: 2px solid blue;
+            background-color: blue;
+            visibility: visible;
+        }
+        button{
+            border: 1px solid lightblue;
+            background-color: lightblue;
+            padding: 5px;
+            margin-top: 10px;
+            display: block;
+        }
+    </style>
+    <script>
+        function Tıkla() {
+            const box = document.getElementById("div2");
+            const mevcutGorunurluk = window.getComputedStyle(box).visibility;
+            if (mevcutGorunurluk === "hidden") {
+                box.style.visibility = "visible";
+            }
+            else if (mevcutGorunurluk === "visible") {
+                box.style.visibility = "hidden";
+            }
+
+        }
+    </script>
+</head>
+
+<body>
+    <div id="div1">
+        <p>Lorem, ipsum dolor.</p>
+    </div>
+    <div id="div2">
+        <p>Lorem, ipsum dolor.</p>
+    </div>
+    <button onclick="Tıkla()">Visibility</button>
+</body>
+
+</html>
