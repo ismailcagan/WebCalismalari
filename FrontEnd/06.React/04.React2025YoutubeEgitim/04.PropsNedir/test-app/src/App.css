@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: lightslategrey;
+    color: black;
+    text-align: center;
+    font-size: 25px;
+}
+img{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 5px;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+.card{
+    border-radius: 10px;
+    background-color: darkgoldenrod;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 50px auto;
+    border: 2px solid black;
+    width: 900px;
+    height: auto;
+    text-align: center;
+}
+.AktifDegil{
+    background-color: darkred;
+    color: white;
+    font-weight: bold;
+}
+.Aktif{
+    background-color: cyan;
+    color: white;
+    font-weight: bold;
+}

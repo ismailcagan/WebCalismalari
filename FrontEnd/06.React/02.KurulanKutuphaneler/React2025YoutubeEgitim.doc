@@ -1,0 +1,4 @@
+npm create vite@latest Proje_Adi -- --template react --> Proje Oluşturma
+
+npm run dev --> Projeyi Başlatma
+
