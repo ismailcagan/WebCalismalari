@@ -1,0 +1,26 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "C# Eğitimi",
+      "description": "C# programlama diline giriş ve ileri seviye konular.",
+      "price": 120,
+      "link": "https://www.youtube.com"
+    },
+    {
+      "id": "2",
+      "title": "Java Eğitimi",
+      "description": "Nesne yönelimli programlama ve Java ekosistemi.",
+      "price": 200,
+      "link": "https://www.youtube.com"
+    },
+    {
+      "id": "3",
+      "title": "SQL Eğitimi",
+      "description": "Veritabanı sorgulama dili ve veri modelleme.",
+      "price": 250,
+      "link": "https://www.youtube.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -2,3 +2,12 @@ npm create vite@latest Proje_Adi -- --template react --> Proje Oluşturma
 
 npm run dev --> Projeyi Başlatma
 
+npm install -g json-server --> Json-server kurma
+
+json-server --version --> version kontrol etme
+
+json-server --watch db.json --> json-server çalıştırma
+
+npm install axios --> axios kurma
+
+
