@@ -1,3 +1,5 @@
+                        REACT
+
 npm create vite@latest Proje_Adi -- --template react --> Proje Oluşturma
 
 npm run dev --> Projeyi Başlatma
@@ -11,3 +13,11 @@ json-server --watch db.json --> json-server çalıştırma
 npm install axios --> axios kurma
 
 
+//**********************************************************
+
+                        REDUX
+
+
+npm install @reduxjs/toolkit
+
+npm install react-redux 
