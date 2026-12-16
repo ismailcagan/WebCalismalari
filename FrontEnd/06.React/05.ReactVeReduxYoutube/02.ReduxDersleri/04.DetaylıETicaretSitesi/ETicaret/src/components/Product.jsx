@@ -1,7 +1,10 @@
 import { Card, CardBody, CardTitle, CardText, CardImg, Badge, Button } from 'reactstrap';
+import { useNavigate } from "react-router-dom"
 
 export default function Product({ product }) {
     const { id, title, price, image, description } = product;
+
+    const navigate = useNavigate()
 
     return (
         <Card
@@ -49,9 +52,11 @@ export default function Product({ product }) {
                         pill
                         style={{ fontSize: '1rem', padding: '0.5rem 0.75rem' }}
                     >
-                        {price.toLocaleString('tr-TR')} ₺
+                        {price?.toLocaleString('tr-TR')} ₺
                     </Badge>
-                    <Button color="success" size="sm" className="px-3">
+                    <Button color="success" size="sm" className="px-3"
+                        onClick={() => navigate("/ProductDetails/" + id)}
+                    >
                         Detayına Git
                     </Button>
                 </div>
