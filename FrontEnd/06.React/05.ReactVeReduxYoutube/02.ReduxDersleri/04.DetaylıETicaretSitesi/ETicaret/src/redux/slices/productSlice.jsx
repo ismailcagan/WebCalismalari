@@ -16,7 +16,7 @@ export const gettAllProducts = createAsyncThunk("getAllProducts", async () => {
 export const productSlice = createSlice({
     name: "products",
     initialState,
-    reducer: {
+    reducers: {
 
     },
     extraReducers: (builder) => {

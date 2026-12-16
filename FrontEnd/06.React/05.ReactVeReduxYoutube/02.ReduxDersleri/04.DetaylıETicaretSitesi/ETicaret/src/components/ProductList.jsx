@@ -13,7 +13,7 @@ export default function ProductList() {
 
     useEffect(() => {
         dispatch(gettAllProducts())
-    }, [])
+    }, [dispatch])
 
     return (
         <Row className="g-3">
