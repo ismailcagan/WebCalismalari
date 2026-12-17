@@ -14,6 +14,7 @@ import {
 } from 'reactstrap';
 import { FaArrowLeft, FaShoppingCart, FaStar, FaMinus, FaPlus } from 'react-icons/fa';
 import { setSelectedProduct } from '../redux/slices/productSlice';
+import { addToBasket } from '../redux/slices/basketSlice';
 
 export default function ProductDetails() {
     const { id } = useParams();
@@ -47,6 +48,18 @@ export default function ProductDetails() {
 
     const handleIncrease = () => setQuantity((q) => q + 1);
     const handleDecrease = () => setQuantity((q) => (q > 1 ? q - 1 : 1));
+
+    const addBasket = () => {
+        const payload = {
+            id,
+            price,
+            image,
+            title,
+            description,
+            quantity
+        }
+        dispatch(addToBasket(payload))
+    }
 
     return (
         <Container className="mt-4">
@@ -143,7 +156,9 @@ export default function ProductDetails() {
                                 </div>
 
                                 {/* SEPETE EKLE */}
-                                <Button color="success" size="lg" block>
+                                <Button color="success" size="lg" block
+                                    onClick={addBasket}
+                                >
                                     <FaShoppingCart className="me-2" /> Sepete Ekle ({quantity})
                                 </Button>
                             </div>

@@ -1,9 +1,9 @@
-import { useState,useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { Link, NavLink } from 'react-router-dom';
+import { useSelector } from 'react-redux';   // ← Redux'tan sepet
 import {
     Navbar,
     NavbarBrand,
-    Collapse,
     Nav,
     NavItem,
     Input,
@@ -13,17 +13,23 @@ import {
 import { FaShoppingCart, FaSun, FaMoon } from 'react-icons/fa';
 
 export default function Header() {
-
     const [darkMode, setDarkMode] = useState(false);
 
+    // Sepetteki toplam ürün adedi
+    const { products: basketProducts = [] } = useSelector((store) => store.basket);
+    const basketCount = basketProducts.reduce(
+        (total, item) => total + item.quantity,
+        0
+    );
+
     useEffect(() => {
-        const root = document.getElementById("root");
+        const root = document.getElementById('root');
         if (darkMode) {
-            root.style.background = "black";
-            root.style.color = "white";
+            root.style.background = 'black';
+            root.style.color = 'white';
         } else {
-            root.style.background = "white";
-            root.style.color = "black";
+            root.style.background = 'white';
+            root.style.color = 'black';
         }
     }, [darkMode]);
 
@@ -31,7 +37,7 @@ export default function Header() {
 
     return (
         <Navbar
-            color={darkMode ? "dark" : "light"}
+            color={darkMode ? 'dark' : 'light'}
             dark={darkMode}
             expand="md"
             container="fluid"
@@ -43,41 +49,41 @@ export default function Header() {
                 <span className="fw-bold fs-4">E-Ticaret</span>
             </NavbarBrand>
 
-            {/* ORTA: Arama Input */}
+            {/* ORTA: Arama */}
             <Nav className="mx-auto my-2 my-md-0" navbar>
                 <NavItem style={{ width: '300px', maxWidth: '100%' }}>
-                    <Input
-                        type="search"
-                        placeholder="Ürün ara..."
-                        className="rounded-pill"
-                    />
+                    <Input type="search" placeholder="Ürün ara..." className="rounded-pill" />
                 </NavItem>
             </Nav>
 
             {/* SAĞ: Sepet + Tema */}
             <Nav className="ms-auto align-items-center gap-2" navbar>
                 <NavItem>
-                    <Button color="link" className="position-relative p-0 me-3">
-                        <FaShoppingCart size={22} className={darkMode ? 'text-light' : 'text-dark'} />
+                    <Link
+                        to="/card"
+                        className="position-relative d-inline-block me-3 text-decoration-none"
+                    >
+                        <FaShoppingCart
+                            size={22}
+                            className={darkMode ? 'text-light' : 'text-dark'}
+                        />
                         <Badge
                             color="danger"
                             pill
                             className="position-absolute top-0 start-100 translate-middle"
                         >
-                            0
+                            {basketCount}
                         </Badge>
-                    </Button>
+                    </Link>
                 </NavItem>
 
                 <NavItem>
-                    <Button
-                        color="link"
-                        className="p-0"
-                        onClick={changeTheme}
-                    >
-                        {
-                            darkMode ?  <FaSun size={22} className="text-warning" onClick={changeTheme} /> : <FaMoon size={22} className="text-dark" color={darkMode ? "dark":"light"} onClick={changeTheme} /> 
-                        }
+                    <Button color="link" className="p-0" onClick={changeTheme}>
+                        {darkMode ? (
+                            <FaSun size={22} className="text-warning" />
+                        ) : (
+                            <FaMoon size={22} className="text-dark" />
+                        )}
                     </Button>
                 </NavItem>
             </Nav>
