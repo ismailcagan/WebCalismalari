@@ -1,11 +1,16 @@
-using TaskManager.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
+using TaskManager.Application.DependencyInjections;
+using TaskManager.Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Veri tabanı bağlantısı
 builder.Services.AddDbContext<AppDbContext>(options =>
- options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"))
+);
+
+// Application katmanı (AutoMapper + Services)
+builder.Services.AddApplication();
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
@@ -20,7 +25,7 @@ if (app.Environment.IsDevelopment())
 
     app.UseSwaggerUI(c =>
     {
-        c.SwaggerEndpoint("/openapi/v1.json","TaskManager API v1");
+        c.SwaggerEndpoint("/openapi/v1.json", "TaskManager API v1");
     });
 }
 
@@ -29,4 +34,3 @@ app.UseAuthentication();
 app.MapControllers();
 
 app.Run();
-

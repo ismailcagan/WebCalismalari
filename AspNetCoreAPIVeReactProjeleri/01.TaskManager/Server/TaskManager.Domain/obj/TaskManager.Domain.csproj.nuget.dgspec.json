@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Domain\\TaskManager.Domain.csproj": {}
+    "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Domain\\TaskManager.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Domain\\TaskManager.Domain.csproj": {
+    "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Domain\\TaskManager.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Domain\\TaskManager.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Domain\\TaskManager.Domain.csproj",
         "projectName": "TaskManager.Domain",
-        "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Domain\\TaskManager.Domain.csproj",
+        "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Domain\\TaskManager.Domain.csproj",
         "packagesPath": "C:\\Users\\Ares\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\PROGRAMLAR\\VisualStudio\\Shared\\NuGetPackages"

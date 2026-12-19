@@ -766,7 +766,9 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
-          "TaskManager.Domain": "1.0.0"
+          "AutoMapper": "17.0.0",
+          "TaskManager.Domain": "1.0.0",
+          "TaskManager.Infrastructure": "1.0.0"
         },
         "compile": {
           "bin/placeholder/TaskManager.Application.dll": {}
@@ -2503,11 +2505,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.API\\TaskManager.API.csproj",
+      "projectUniqueName": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.API\\TaskManager.API.csproj",
       "projectName": "TaskManager.API",
-      "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.API\\TaskManager.API.csproj",
+      "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.API\\TaskManager.API.csproj",
       "packagesPath": "C:\\Users\\Ares\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.API\\obj\\",
+      "outputPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\PROGRAMLAR\\VisualStudio\\Shared\\NuGetPackages"
@@ -2530,11 +2532,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Application\\TaskManager.Application.csproj": {
-              "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Application\\TaskManager.Application.csproj"
+            "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Application\\TaskManager.Application.csproj": {
+              "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Application\\TaskManager.Application.csproj"
             },
-            "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj"
+            "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj"
             }
           }
         }

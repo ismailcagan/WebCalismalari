@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hduNqcDPZIY=",
+  "dgSpecHash": "O9kDbbn6o1c=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\Server\\TaskManager.API\\TaskManager.API.csproj",
+  "projectFilePath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.API\\TaskManager.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Ares\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
     "C:\\Users\\Ares\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

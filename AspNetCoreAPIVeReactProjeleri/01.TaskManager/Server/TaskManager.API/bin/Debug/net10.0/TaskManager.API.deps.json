@@ -563,7 +563,9 @@
       },
       "TaskManager.Application/1.0.0": {
         "dependencies": {
-          "TaskManager.Domain": "1.0.0"
+          "AutoMapper": "17.0.0",
+          "TaskManager.Domain": "1.0.0",
+          "TaskManager.Infrastructure": "1.0.0"
         },
         "runtime": {
           "TaskManager.Application.dll": {
