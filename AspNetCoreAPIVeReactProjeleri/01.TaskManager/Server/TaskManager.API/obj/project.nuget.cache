@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "CsxuUNppS/0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.API\\TaskManager.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ares\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.14.0\\microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.14.0\\microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.identitymodel.logging\\8.14.0\\microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.14.0\\microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.openapi\\2.10.0\\microsoft.openapi.2.10.0.nupkg.sha512",
+    "C:\\Users\\Ares\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.0.1\\swashbuckle.aspnetcore.swaggerui.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

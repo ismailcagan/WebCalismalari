@@ -1,0 +1,50 @@
++++++++++++++++++++++++++++++ ASP NET CORE API ++++++++++++++++++++++++++++++++++++++
+
+1- Proje Oluşturma
+------------------------------
+
+dotnet new sln -n TaskManager
+
+dotnet new classlib -n TaskManager.Domain
+dotnet new classlib -n TaskManager.Application
+dotnet new classlib -n TaskManager.Infrastructure
+dotnet new webapi -n TaskManager.API
+
+2- Solution Ekleme
+----------------------------------
+
+dotnet sln add TaskManager.Domain/TaskManager.Domain.csproj
+dotnet sln add TaskManager.Application/TaskManager.Application.csproj
+dotnet sln add TaskManager.Infrastructure/TaskManager.Infrastructure.csproj
+dotnet sln add TaskManager.API/TaskManager.API.csproj
+
+3- Bağımlılıkları Yönetme
+-------------------------------------------
+
+# Application → Domain
+dotnet add TaskManager.Application/TaskManager.Application.csproj reference TaskManager.Domain/TaskManager.Domain.csproj
+
+# Infrastructure → Domain
+dotnet add TaskManager.Infrastructure/TaskManager.Infrastructure.csproj reference TaskManager.Domain/TaskManager.Domain.csproj
+
+# API → Application + Infrastructure
+dotnet add TaskManager.API/TaskManager.API.csproj reference TaskManager.Application/TaskManager.Application.csproj
+dotnet add TaskManager.API/TaskManager.API.csproj reference TaskManager.Infrastructure/TaskManager.Infrastructure.csproj
+
+4- Paketlerin Kurulumu
+-------------------------------------------
+
+cd TaskManager.Infrastructure
+dotnet add package Microsoft.EntityFrameworkCore
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
+
+
+cd ../TaskManager.API
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
+dotnet add package Swashbuckle.AspNetCore
+
+cd ../TaskManager.Application
+dotnet add package AutoMapper
+

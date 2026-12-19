@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FuKdtevX6OA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ares\\Desktop\\Yazilimlar\\WebProgramlama\\WebCalismalari\\AspNetCoreAPIVeReactProjeleri\\01.TaskManager\\server\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ares\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\11.0.1\\microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
