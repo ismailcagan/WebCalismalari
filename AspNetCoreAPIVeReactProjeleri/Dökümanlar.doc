@@ -1,5 +1,14 @@
 +++++++++++++++++++++++++++++ ASP NET CORE API ++++++++++++++++++++++++++++++++++++++
 
+TaskManager/
+├── Client/                          ← React (henüz başlanmadı)
+└── Server/
+    ├── TaskManager.sln              ← Solution
+    ├── TaskManager.Domain/          ← Entity'ler (saf)
+    ├── TaskManager.Application/     ← İş mantığı
+    ├── TaskManager.Infrastructure/  ← EF Core, DbContext
+    └── TaskManager.API/             ← Controller, Program.cs
+
 1- Proje Oluşturma
 ------------------------------
 
@@ -34,17 +43,84 @@ dotnet add TaskManager.API/TaskManager.API.csproj reference TaskManager.Infrastr
 4- Paketlerin Kurulumu
 -------------------------------------------
 
+cd TaskManager.API
+dotnet add package AutoMapper --version 17.0.0
+dotnet add package Microsoft.AspNetCore.OpenApi --version 10.0.4
+dotnet add package Swashbuckle.AspNetCore.SwaggerUI --version 10.0.1
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.0
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 10.0.15
+
 cd TaskManager.Infrastructure
-dotnet add package Microsoft.EntityFrameworkCore
-dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
-dotnet add package Microsoft.EntityFrameworkCore.Tools
-dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
+dotnet add package Microsoft.EntityFrameworkCore --version 10.0.15
+dotnet add package Microsoft.EntityFrameworkCore.Relational --version 10.0.15
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 10.0.15
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 10.0.15
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.0
 
 
-cd ../TaskManager.API
-dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
-dotnet add package Swashbuckle.AspNetCore
 
-cd ../TaskManager.Application
-dotnet add package AutoMapper
+5- Docker-Compose.yml
+--------------------------------------------
+services:
+  postgres:
+    image: postgres:16
+    container_name: taskmanager-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: taskmanager
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: taskmanager
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+
+  Çalıştırma
+  docker compose up -d
+
+
+6- Docker Komutları
+--------------------------------------------------
+8. Docker Komutları (Sık Kullanılan)
+Komut	Ne yapar?
+docker ps	Çalışan container'lar
+docker ps -a	Tüm container'lar (durdurulmuş dahil)
+docker start taskmanager-postgres	Başlat
+docker stop taskmanager-postgres	Durdur
+docker restart taskmanager-postgres	Yeniden başlat
+docker rm taskmanager-postgres	Sil (durdurulmuşsa)
+docker logs taskmanager-postgres	Loglar
+docker exec -it taskmanager-postgres psql -U taskmanager -d taskmanager	psql'e bağlan
+docker compose up -d	Compose ile başlat
+docker compose down	Durdur + sil (veri kalır)
+docker compose down -v	Durdur + veri de sil (volume dahil)
+
+
+7- Docker Container'a Bağlanma
+---------------------------------------
+docker exec -it taskmanager-postgres psql -U taskmanager -d taskmanager
+
+\dt              -- tabloları listele
+\du              -- kullanıcıları listele
+\l               -- veritabanlarını listele
+\d "Tasks"       -- tablo yapısı
+SELECT * FROM "Tasks";
+\q               -- çık
+
+
+8- Migration Alma
+-------------------------------------------------
+cd TaskManager.API
+dotnet ef migrations add InitialCreate --project ../TaskManager.Infrastructure --startup-project .
+
+--project → migration dosyaları nereye (Infrastructure).
+--startup-project . → hangi proje çalışsın (API — . nokta şart).
+
++++++++++++++++++++++++++++++
+
+dotnet ef database update --project ../TaskManager.Infrastructure --startup-project .
+dotnet ef database update --project ../TaskManager.Infrastructure --startup-project .
 

@@ -14,3 +14,5 @@ C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeRe
 C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeReactProjeleri\01.TaskManager\server\TaskManager.Infrastructure\obj\Debug\net10.0\refint\TaskManager.Infrastructure.dll
 C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeReactProjeleri\01.TaskManager\server\TaskManager.Infrastructure\obj\Debug\net10.0\TaskManager.Infrastructure.pdb
 C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeReactProjeleri\01.TaskManager\server\TaskManager.Infrastructure\obj\Debug\net10.0\ref\TaskManager.Infrastructure.dll
+C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeReactProjeleri\01.TaskManager\Server\TaskManager.Infrastructure\bin\Debug\net10.0\TaskManager.Infrastructure.runtimeconfig.json
+C:\Users\Ares\Desktop\Yazilimlar\WebProgramlama\WebCalismalari\AspNetCoreAPIVeReactProjeleri\01.TaskManager\Server\TaskManager.Infrastructure\obj\Debug\net10.0\TaskManager.Infrastructure.genruntimeconfig.cache
