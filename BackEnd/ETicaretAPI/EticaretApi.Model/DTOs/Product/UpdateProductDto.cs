@@ -1,0 +1,15 @@
+namespace EticaretApi.Model.DTOs.Product;
+
+public class UpdateProductDto
+{
+    public string Name { get; set; } = string.Empty;
+    public string? Description { get; set; }
+    public decimal Price { get; set; }
+    public decimal? DiscountPrice { get; set; }
+    public int Stock { get; set; }
+    public string SKU { get; set; } = string.Empty;
+    public string? Brand { get; set; }
+    public bool IsActive { get; set; }
+    public int CategoryId { get; set; }
+    public List<int>? TagIds { get; set; }
+}

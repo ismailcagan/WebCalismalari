@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ETicaretApi.Business/ETicaretApi.Business.csproj" />
+  <Project Path="ETicaretApi.DataAccess/ETicaretApi.DataAccess.csproj" />
+  <Project Path="ETicaretApi.Model/ETicaretApi.Model.csproj" />
+  <Project Path="ETicaretApi.WebAPI/ETicaretApi.WebAPI.csproj" />
+</Solution>
